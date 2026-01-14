@@ -577,7 +577,7 @@ const teamMembers: TeamMembersByYear = {
       id: 9,
       name: 'Aryan Raj',
       position: 'Assistant General Secretary',
-      department: 'Production Engineering',
+      department: 'Computational Mathematics Engineering',
       image: '/images/aryan.jpg',
       socialLinks: {
         linkedin: 'https://www.linkedin.com/in/aryan-raj-30443225b',
@@ -589,7 +589,7 @@ const teamMembers: TeamMembersByYear = {
       id: 10,
       name: 'Prajna Bal',
       position: 'Assistant General Secretary',
-      department: 'Engineering Physics',
+      department: 'Electronics and Communication Engineering ',
       image: '/images/prajna.jpg',
       socialLinks: {
         linkedin: 'https://www.linkedin.com/in/prajna-bal-93a793231',
@@ -757,7 +757,7 @@ const teamMembers: TeamMembersByYear = {
       id: 24,
       name: 'Akash Debbarma',
       position: 'Design & Editing Lead',
-      department: '',
+      department: 'Computer Science & Engineering',
       image: '/images/placeholder.jpg',
       socialLinks: {
         linkedin: '',
@@ -769,7 +769,7 @@ const teamMembers: TeamMembersByYear = {
       id: 25,
       name: 'Abhishek Kumar',
       position: 'Design & Editing Lead',
-      department: '',
+      department: 'Electrical Engineering',
       image: '/images/placeholder.jpg',
       socialLinks: {
         linkedin: '',
@@ -781,7 +781,7 @@ const teamMembers: TeamMembersByYear = {
       id: 26,
       name: 'Sulochana Mandal',
       position: 'PR Lead',
-      department: '',
+      department: 'Computer Science & Engineering',
       image: '/images/placeholder.jpg',
       socialLinks: {
         linkedin: '',
